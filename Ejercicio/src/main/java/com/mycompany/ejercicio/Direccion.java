@@ -13,6 +13,9 @@ public class Direccion {
     private String ciudad;
     private String pais;
 
+    public Direccion() {
+    }
+    
     public Direccion(String calle, String ciudad, String pais) {
         this.calle = calle;
         this.ciudad = ciudad;

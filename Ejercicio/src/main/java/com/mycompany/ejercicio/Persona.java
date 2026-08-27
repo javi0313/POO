@@ -39,6 +39,7 @@ public class Persona {
         this.FechaDeNacimiento = FechaDeNacimiento;
     }
 
+    
     public Persona(String nombre, String apellido, Date FechaDeNacimiento) {
         this.nombre = nombre;
         this.apellido = apellido;
