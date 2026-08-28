@@ -4,6 +4,7 @@
  */
 package com.mycompany.ejercicio;
 
+import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
 
@@ -15,22 +16,22 @@ public abstract class Estudiante extends Persona {
     private  String codigoEstudiante ;
     private Direccion direccion;
     private ProgramaAcademico ProgramaAcademico;
-    private List<Curso> listaDeCursos;
+    private List<Curso> cursosMatriculados;
     
     public Estudiante() {
         super();
         this.codigoEstudiante = "EST" + codigoEstudiante;
         this.direccion = new Direccion();
         this.ProgramaAcademico = ProgramaAcademico;
-        this.listaDeCursos = listaDeCursos;
+        this.cursosMatriculados = new ArrayList<>();
     }
 
-    public Estudiante(String codigoEstudiante, Direccion direccion, ProgramaAcademico ProgramaAcademico, List<Curso> listaDeCursos, String nombre, String apellido, Date FechaDeNacimiento, String calle, String pais, String ciudad) {
-        super(nombre, apellido, FechaDeNacimiento);
+    public Estudiante(String codigoEstudiante, Direccion direccion, ProgramaAcademico Program, List<Curso> listaDeCursos, String n1, String apellido, Date FechaDeNacimiento, String calle, String pais, String ciudad) {
+        super(n1, apellido, FechaDeNacimiento); 
         this.codigoEstudiante = "EST" + codigoEstudiante;
         this.direccion = new Direccion(calle, ciudad, pais);
-        this.ProgramaAcademico = ProgramaAcademico;
-        this.listaDeCursos = listaDeCursos;
+        this.ProgramaAcademico = Program;
+        this.cursosMatriculados = listaDeCursos;
     }
 
     public String getCodigoEstudiante() {
@@ -58,11 +59,11 @@ public abstract class Estudiante extends Persona {
     }
 
     public List<Curso> getListaDeCursos() {
-        return listaDeCursos;
+        return cursosMatriculados;
     }
 
     public void setListaDeCursos(List<Curso> listaDeCursos) {
-        this.listaDeCursos = listaDeCursos;
+        this.cursosMatriculados = listaDeCursos;
     }
 
     
